@@ -1,0 +1,16 @@
+{
+  "service": "finpay-gateway-2500027",
+  "endpoints": {
+    "authorize": "/v1/payments/authorize",
+    "capture": "/v1/payments/capture"
+  },
+  "auth": {
+    "mode": "token-header",
+    "header": "X-FinPay-Auth",
+    "keyId": "mock-key-2500027"
+  },
+  "timeouts": {
+    "connectMs": 1200,
+    "readMs": 3500
+  }
+}
